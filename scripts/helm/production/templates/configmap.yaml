@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Values.fullnameOverride }}-config
+  labels:
+    app: {{ .Values.project }}
+    release: {{ .Release.Name }}
+data:
+  ENVIRONMENT: {{ .Values.env | quote }}
+  APP_NAME: {{ .Values.project | quote }}
+  PORT: {{ .Values.port | quote }}

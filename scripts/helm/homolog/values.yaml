@@ -1,0 +1,11 @@
+env: "homolog"
+fullnameOverride: "goflow-poc-homolog"
+project: "goflow-poc"
+port: 8080
+
+replicaCount: 1
+
+image:
+  repository: goflow-poc
+  tag: latest
+  pullPolicy: IfNotPresent

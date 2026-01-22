@@ -1,0 +1,11 @@
+env: "production"
+fullnameOverride: "goflow-poc-prod"
+project: "goflow-poc"
+port: 8080
+
+replicaCount: 3
+
+image:
+  repository: goflow-poc
+  tag: latest
+  pullPolicy: IfNotPresent
